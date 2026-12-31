@@ -239,6 +239,10 @@
         "provider": "KonsorTech"
       },
       {
+        "address": "https://evm-rpc.nodesafe-dapp.xyz/epix/",
+        "provider": "NodeSafe"
+      },
+      {
         "address": "https://epix-evm.tintonode.win",
         "provider": "TinTo"
       },
