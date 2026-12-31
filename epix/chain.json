@@ -239,7 +239,7 @@
         "provider": "KonsorTech"
       },
       {
-        "address": "https://json-rpc.nodesafe-dapp.xyz/epix/",
+        "address": "https://evm-rpc.nodesafe-dapp.xyz/epix/",
         "provider": "NodeSafe"
       },
       {
